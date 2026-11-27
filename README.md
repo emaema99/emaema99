@@ -16,7 +16,7 @@
 
 ---
 
-I'm a PhD candidate at the [Technical University of Munich](https://www.tum.de/en/), working at the intersection of engineering and intelligent systems. My research focuses on building technologies that augment and assist human movement.
+I'm a PhD candidate at the [Technical University of Munich](https://www.tum.de/en/).
 
 Before TUM, I completed a Master's in Bioengineering at the [University of Genoa](https://unige.it/en) and a Bachelor's in Biomedical Engineering at [Politecnico di Milano](https://www.polimi.it/en).
 
